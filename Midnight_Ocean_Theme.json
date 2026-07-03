@@ -1,0 +1,28 @@
+{
+  "name": "Midnight Ocean - Telco Churn",
+  "dataColors": [
+    "#00A9A5",
+    "#FF6B6B",
+    "#0B3D91",
+    "#FFB020",
+    "#6C63FF",
+    "#2EC4B6",
+    "#457B9D",
+    "#94A3B8"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B2430",
+  "tableAccent": "#00A9A5",
+  "good": "#00A9A5",
+  "neutral": "#FFB020",
+  "bad": "#FF6B6B",
+  "maximum": "#0B3D91",
+  "center": "#FFB020",
+  "minimum": "#F5F7FA",
+  "textClasses": {
+    "callout": { "fontSize": 36, "fontFace": "Segoe UI Semibold", "color": "#1B2430" },
+    "title": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#1B2430" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#5B6B79" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#5B6B79" }
+  }
+}
